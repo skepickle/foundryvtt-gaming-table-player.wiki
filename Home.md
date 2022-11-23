@@ -1,11 +1,3 @@
-<br />
-<p align="center">
-  <h3 align="center">Gaming Table Player - Gaming Table module for FoundryVTT</h3>
-  <p align="center">
-    A module for FoundryVTT to allow for control of a utility-player logged in via a gaming table.
-  </p>
-</p>
-
 # Gaming Table Player
 The main purpose of this module is to aid GMs that are running their sessions on a gaming table. In order for the module to work properly, a new utility player must be created and configured in the module's settings. This utility player should be configured to have Owner permissions of all the PCs.
 
